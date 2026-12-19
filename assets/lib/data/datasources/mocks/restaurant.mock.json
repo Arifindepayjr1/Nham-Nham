@@ -18,13 +18,13 @@
         {
           "id": "cat_004",
           "name": "Desserts",
-          "iconUrl": "assets/category/dessert.png"
+          "iconUrl": "assets/category/desserts.png"
         }
       ],
       "rating": 4.7,
-      "bannerUrl": "assets/restaurants/restaurants_banner_1.png",
+      "bannerUrl": "assets/restaurants/restaurants_banner_1.webp",
       "iconUrl": "assets/restaurants/restaurants_icon/restaurants_icon_1.png",
-      "coverUrl": "assets/restaurants/restaurants_cover/restaurants_cover_1.png"
+      "coverUrl": "assets/restaurants/restaurants_cover/restaurants_cover_1.webp"
     },
     {
       "id": "rest_002",
@@ -43,9 +43,9 @@
         }
       ],
       "rating": 4.5,
-      "bannerUrl": "assets/restaurants/restaurants_banner_2.png",
+      "bannerUrl": "assets/restaurants/restaurants_banner_2.webp",
       "iconUrl": "assets/restaurants/restaurants_icon/restaurants_icon_2.png",
-      "coverUrl": "assets/restaurants/restaurants_cover/restaurants_cover_2.png"
+      "coverUrl": "assets/restaurants/restaurants_cover/restaurants_cover_2.webp"
     },
     {
       "id": "rest_003",
@@ -64,9 +64,9 @@
         }
       ],
       "rating": 4.8,
-      "bannerUrl": "assets/restaurants/restaurants_banner_3.png",
+      "bannerUrl": "assets/restaurants/restaurants_banner_3.webp",
       "iconUrl": "assets/restaurants/restaurants_icon/restaurants_icon_3.png",
-      "coverUrl": "assets/restaurants/restaurants_cover/restaurants_cover_3.png"
+      "coverUrl": "assets/restaurants/restaurants_cover/restaurants_cover_3.webp"
     },
     {
       "id": "rest_004",
@@ -85,7 +85,7 @@
         }
       ],
       "rating": 4.6,
-      "bannerUrl": "assets/restaurants/restaurants_banner_4.png",
+      "bannerUrl": "assets/restaurants/restaurants_banner_4.webp",
       "iconUrl": "assets/restaurants/restaurants_icon/restaurants_icon_4.png",
       "coverUrl": "assets/restaurants/restaurants_cover/restaurants_cover_4.png"
     },
@@ -102,13 +102,13 @@
         {
           "id": "cat_004",
           "name": "Desserts",
-          "iconUrl": "assets/category/dessert.png"
+          "iconUrl": "assets/category/desserts.png"
         }
       ],
       "rating": 4.9,
       "bannerUrl": "assets/restaurants/restaurants_banner_5.png",
-      "iconUrl": "assets/restaurants/restaurants_icon/restaurants_icon_5.png",
-      "coverUrl": "assets/restaurants/restaurants_cover/restaurants_cover_5.png"
+      "iconUrl": "assets/restaurants/restaurants_icon/restaurants_icon_5.webp",
+      "coverUrl": "assets/restaurants/restaurants_cover/restaurants_cover_5.webp"
     },
     {
       "id": "rest_006",
@@ -144,13 +144,13 @@
         {
           "id": "cat_005",
           "name": "Beverages",
-          "iconUrl": "assets/category/beverage.png"
+          "iconUrl": "assets/category/beverages.png"
         }
       ],
       "rating": 4.6,
       "bannerUrl": "assets/restaurants/restaurants_banner_7.png",
-      "iconUrl": "assets/restaurants/restaurants_icon/restaurants_icon_7.png",
-      "coverUrl": "assets/restaurants/restaurants_cover/restaurants_cover_7.png"
+      "iconUrl": "assets/restaurants/restaurants_icon/restaurants_icon_7.webp",
+      "coverUrl": "assets/restaurants/restaurants_cover/restaurants_cover_7.webp"
     }
   ]
 }
