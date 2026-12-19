@@ -1,0 +1,156 @@
+{
+  "restaurants": [
+    {
+      "id": "rest_001",
+      "name": "Pizza Palace",
+      "description": "Authentic Italian pizza made with fresh ingredients and traditional recipes",
+      "location": {
+        "latitude": 11.5564,
+        "longitude": 104.9282,
+        "address": "Street 51, Sangkat Boeung Keng Kang, Khan Chamkarmon, Phnom Penh"
+      },
+      "categorys": [
+        {
+          "id": "cat_001",
+          "name": "Pizza",
+          "iconUrl": "assets/category/pizza.png"
+        },
+        {
+          "id": "cat_004",
+          "name": "Desserts",
+          "iconUrl": "assets/category/dessert.png"
+        }
+      ],
+      "rating": 4.7,
+      "bannerUrl": "assets/restaurants/restaurants_banner_1.png",
+      "iconUrl": "assets/restaurants/restaurants_icon/restaurants_icon_1.png",
+      "coverUrl": "assets/restaurants/restaurants_cover/restaurants_cover_1.png"
+    },
+    {
+      "id": "rest_002",
+      "name": "Burger House",
+      "description": "Premium gourmet burgers with locally sourced ingredients",
+      "location": {
+        "latitude": 11.5588,
+        "longitude": 104.9178,
+        "address": "Street 308, Sangkat Boeung Keng Kang, Khan Chamkarmon, Phnom Penh"
+      },
+      "categorys": [
+        {
+          "id": "cat_002",
+          "name": "Burgers",
+          "iconUrl": "assets/category/burger.png"
+        }
+      ],
+      "rating": 4.5,
+      "bannerUrl": "assets/restaurants/restaurants_banner_2.png",
+      "iconUrl": "assets/restaurants/restaurants_icon/restaurants_icon_2.png",
+      "coverUrl": "assets/restaurants/restaurants_cover/restaurants_cover_2.png"
+    },
+    {
+      "id": "rest_003",
+      "name": "Weekend Food",
+      "description": "Traditional Vietnamese cuisine with modern twist",
+      "location": {
+        "latitude": 11.5501,
+        "longitude": 104.928,
+        "address": "Street 136, Sangkat Veal Vong, Khan 7 Makara, Phnom Penh"
+      },
+      "categorys": [
+        {
+          "id": "cat_003",
+          "name": "Khmer Foods",
+          "iconUrl": "assets/category/khmer.png"
+        }
+      ],
+      "rating": 4.8,
+      "bannerUrl": "assets/restaurants/restaurants_banner_3.png",
+      "iconUrl": "assets/restaurants/restaurants_icon/restaurants_icon_3.png",
+      "coverUrl": "assets/restaurants/restaurants_cover/restaurants_cover_3.png"
+    },
+    {
+      "id": "rest_004",
+      "name": "Khmer Delight",
+      "description": "Authentic Cambodian dishes prepared by local chefs",
+      "location": {
+        "latitude": 11.562,
+        "longitude": 104.912,
+        "address": "Street 178, Sangkat Toul Svay Prey, Khan Chamkarmon, Phnom Penh"
+      },
+      "categorys": [
+        {
+          "id": "cat_003",
+          "name": "Asian",
+          "iconUrl": "assets/category/khmer.png"
+        }
+      ],
+      "rating": 4.6,
+      "bannerUrl": "assets/restaurants/restaurants_banner_4.png",
+      "iconUrl": "assets/restaurants/restaurants_icon/restaurants_icon_4.png",
+      "coverUrl": "assets/restaurants/restaurants_cover/restaurants_cover_4.png"
+    },
+    {
+      "id": "rest_005",
+      "name": "Sweet Dreams Bakery",
+      "description": "Artisan pastries, cakes, and desserts made fresh daily",
+      "location": {
+        "latitude": 11.548,
+        "longitude": 104.92,
+        "address": "Street 302, Sangkat Boeung Keng Kang, Khan Chamkarmon, Phnom Penh"
+      },
+      "categorys": [
+        {
+          "id": "cat_004",
+          "name": "Desserts",
+          "iconUrl": "assets/category/dessert.png"
+        }
+      ],
+      "rating": 4.9,
+      "bannerUrl": "assets/restaurants/restaurants_banner_5.png",
+      "iconUrl": "assets/restaurants/restaurants_icon/restaurants_icon_5.png",
+      "coverUrl": "assets/restaurants/restaurants_cover/restaurants_cover_5.png"
+    },
+    {
+      "id": "rest_006",
+      "name": "Spice Garden",
+      "description": "Authentic flavors with adjustable spice levels",
+      "location": {
+        "latitude": 11.554,
+        "longitude": 104.931,
+        "address": "Street 214, Sangkat Toul Tom Poung, Khan Chamkarmon, Phnom Penh"
+      },
+      "categorys": [
+        {
+          "id": "cat_003",
+          "name": "Khmer Foods",
+          "iconUrl": "assets/category/khmer.png"
+        }
+      ],
+      "rating": 4.4,
+      "bannerUrl": "assets/restaurants/restaurants_banner_6.png",
+      "iconUrl": "assets/restaurants/restaurants_icon/restaurants_icon_6.png",
+      "coverUrl": "assets/restaurants/restaurants_cover/restaurants_cover_6.png"
+    },
+    {
+      "id": "rest_007",
+      "name": "The Coffee Bean",
+      "description": "Premium coffee and light snacks in a cozy atmosphere",
+      "location": {
+        "latitude": 11.56,
+        "longitude": 104.925,
+        "address": "Street 240, Sangkat Chak Tomuk, Khan Daun Penh, Phnom Penh"
+      },
+      "categorys": [
+        {
+          "id": "cat_005",
+          "name": "Beverages",
+          "iconUrl": "assets/category/beverage.png"
+        }
+      ],
+      "rating": 4.6,
+      "bannerUrl": "assets/restaurants/restaurants_banner_7.png",
+      "iconUrl": "assets/restaurants/restaurants_icon/restaurants_icon_7.png",
+      "coverUrl": "assets/restaurants/restaurants_cover/restaurants_cover_7.png"
+    }
+  ]
+}
