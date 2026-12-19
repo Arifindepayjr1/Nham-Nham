@@ -43,6 +43,7 @@ class _UserLocationState extends State<UserLocation> {
   }
 
   Future<void> _getAddressFromLatitudeLongtitude() async {
+    String? savedAddress;
     try {
       UserLocalDatasources userLocalDatasources = UserLocalDatasources();
       UserRepository userRepository = UserRepository(
@@ -51,6 +52,7 @@ class _UserLocationState extends State<UserLocation> {
       UserService userService = UserService(userRepository: userRepository);
       Location userLocation = await userService.getUserLocation();
 
+      savedAddress = userLocation.address;
       longitude = userLocation.longitude;
       latitude = userLocation.latitude;
 
@@ -81,11 +83,16 @@ class _UserLocationState extends State<UserLocation> {
       }
     } catch (error) {
       logger.e("Error Occur When Trying to Fetch Address : $error");
+      // Reverse geocoding is not available everywhere (e.g. on the web), so
+      // fall back to the address saved on the user's profile.
+      final parts = savedAddress?.split(",").map((p) => p.trim()).toList();
+      final hasAddress = parts != null && parts.length >= 3;
+      if (!mounted) return;
       setState(() {
-        address = "Unknown Location";
-        postalCode = "N/A";
-        locality = "Unknown Location";
-        subLocality = "N/A";
+        address = savedAddress ?? "Unknown Location";
+        postalCode = hasAddress ? parts.last : "N/A";
+        locality = hasAddress ? parts[parts.length - 2] : "Unknown Location";
+        subLocality = hasAddress ? parts.first : "N/A";
       });
     }
   }

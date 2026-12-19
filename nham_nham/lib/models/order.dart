@@ -16,7 +16,7 @@ class Order {
 
   final Location pickupLocation;
   final Location dropOffLocation;
-  final String deliveryPersonId;
+  final String? deliveryPersonId; // null until a driver is assigned
   final DateTime createdAt;
 
   final PaymentMethod paymentMethod;
@@ -67,7 +67,7 @@ class Order {
       dropOffLocation: Location.fromJson(
         json['dropOffLocation'] as Map<String, dynamic>,
       ),
-      deliveryPersonId: json['deliveryPersonId'] as String,
+      deliveryPersonId: json['deliveryPersonId'] as String?,
       createdAt: DateTime.parse(json['createdAt'] as String),
       paymentMethod: PaymentMethod.values.firstWhere(
         (e) => e.name == json['paymentMethod'],

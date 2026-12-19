@@ -51,6 +51,12 @@ class _MapDisplayState extends State<MapDisplay> {
 
   @override
   Widget build(BuildContext context) {
+    if (_center == null) {
+      return const SizedBox(
+        height: 182,
+        child: Center(child: CircularProgressIndicator()),
+      );
+    }
     return GestureDetector(
       onDoubleTap: () {
         Navigator.of(context).push(

@@ -1,3 +1,4 @@
+import "package:flutter/foundation.dart" show kIsWeb;
 import "package:flutter/material.dart";
 import "package:nham_nham/screens/main_screen.dart";
 
@@ -34,7 +35,37 @@ class MyApp extends StatelessWidget {
           bodyMedium: TextStyle(fontSize: 14, color: Colors.white),
         ),
       ),
+      builder: (context, child) => PhoneFrame(child: child!),
       home: MainScreen(),
+    );
+  }
+}
+
+/// Keeps the app at phone width when it runs in a wide browser window.
+class PhoneFrame extends StatelessWidget {
+  static const double maxWidth = 430;
+  final Widget child;
+
+  const PhoneFrame({super.key, required this.child});
+
+  @override
+  Widget build(BuildContext context) {
+    final media = MediaQuery.of(context);
+    if (!kIsWeb || media.size.width <= maxWidth) return child;
+
+    return ColoredBox(
+      color: const Color(0xFFE9EFE9),
+      child: Center(
+        child: SizedBox(
+          width: maxWidth,
+          child: ClipRect(
+            child: MediaQuery(
+              data: media.copyWith(size: Size(maxWidth, media.size.height)),
+              child: child,
+            ),
+          ),
+        ),
+      ),
     );
   }
 }

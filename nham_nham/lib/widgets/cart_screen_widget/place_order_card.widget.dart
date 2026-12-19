@@ -57,7 +57,7 @@ class _PlaceOrderCardState extends State<PlaceOrderCard> {
 
   Future<void> _addOrders() async {
     User user = await _cartService.userService.getUserInfo();
-    _orderService.addOrderList(
+    await _orderService.addOrderList(
       widget.cart,
       _foodsService,
       user,
@@ -135,6 +135,7 @@ class _PlaceOrderCardState extends State<PlaceOrderCard> {
 
                     _cartService.userCartItem.clear();
 
+                    if (!context.mounted) return;
                     Navigator.of(context).popUntil((route) => route.isFirst);
                     widget.onOrderPlaced?.call();
                   },
